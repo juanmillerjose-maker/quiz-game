@@ -1,0 +1,614 @@
+[
+  {
+    "category": "Any Category",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "What programming language does the Source Engine use?",
+        "category_badge": "Entertainment: Video Games",
+        "difficulty_badge": "Hard",
+        "answers": [
+          "A. Lua",
+          "B. C++",
+          "C. Python",
+          "D. Java"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "An organism described as \"heliotropic\" has a tendancy to move towards which of these things?",
+        "category_badge": "Science & Nature",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Water",
+          "B. Pollen",
+          "C. Light",
+          "D. Trees"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=9",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=9",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=10",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=10",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "General Knowledge",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "What alcoholic drink is mainly made from juniper berries?",
+        "category_badge": "General Knowledge",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Vodka",
+          "B. Tequila",
+          "C. Rum",
+          "D. Gin"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "Which of these companies does NOT manufacture automobiles?",
+        "category_badge": "General Knowledge",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Nissan",
+          "B. GMC",
+          "C. Fiat",
+          "D. Ducati"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=9",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=9",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=10",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=10",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Books",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "What is the name of the fourth book in Stephen King's The Dark Tower series?",
+        "category_badge": "Entertainment: Books",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Hearts in Atlantis",
+          "B. Wolves of the Calla",
+          "C. Wizard and Glass",
+          "D. The Dark Half"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "American illustrator and writer Maurice Sendak is most well-known for writing which children's book?",
+        "category_badge": "Entertainment: Books",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Charlie and the Chocolate Factory",
+          "B. The Cat in the Hat",
+          "C. The Neverending Story",
+          "D. Where The Wild Things Are"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=10",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=10",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Film",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "In Avengers: Infinity War, where was the Soul Stone located?",
+        "category_badge": "Entertainment: Film",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Knowhere",
+          "B. Vormir",
+          "C. Xandar",
+          "D. Asgard"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "Who played the female lead in the 1933 film \"King Kong\"?",
+        "category_badge": "Entertainment: Film",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Mae West",
+          "B. Fay Wray",
+          "C. Jean Harlow",
+          "D. Vivien Leigh"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=11",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Music",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "According to a Beatles song, who kept her face in a jar by the door?",
+        "category_badge": "Entertainment: Music",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Molly Jones",
+          "B. Lady Madonna",
+          "C. Loretta Martin",
+          "D. Eleanor Rigby"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "Who released the 1991 album \"Out of Time\"?",
+        "category_badge": "Entertainment: Music",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Coldplay",
+          "B. U2",
+          "C. The Rolling Stones",
+          "D. R.E.M."
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=12",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Musicals & Theatres",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "In Macbeth, the eyes of what animals were used in the Witches' cauldron?",
+        "category_badge": "Entertainment: Musicals & Theatres",
+        "difficulty_badge": "Hard",
+        "answers": [
+          "A. Newts",
+          "B. Humans",
+          "C. Squids",
+          "D. Sharks"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "The musical \"Dirty Rotten Scoundrels\" is set in what country?",
+        "category_badge": "Entertainment: Musicals & Theatres",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. France",
+          "B. USA",
+          "C. Sweden",
+          "D. Germany"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=13",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Television",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Who was the first Big Brother US winner to win with a perfect game?",
+        "category_badge": "Entertainment: Television",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Rachael Reilly",
+          "B. Jordan Lloyd",
+          "C. Dan Gheesling",
+          "D. Ian Terry"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "What was the name of Ross' pet monkey on \"Friends\"?",
+        "category_badge": "Entertainment: Television",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Champ",
+          "B. Jojo",
+          "C. Marcel",
+          "D. George"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=14",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Video Games",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "Which of the following Zelda games did not feature Ganon as a final boss?",
+        "category_badge": "Entertainment: Video Games",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Skyward Sword",
+          "B. Breath of the Wild",
+          "C. Majora's Mask",
+          "D. Ocarina of Time"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "In Rainbow 6 Siege, what is Ela and Zofia's last name?",
+        "category_badge": "Entertainment: Video Games",
+        "difficulty_badge": "Hard",
+        "answers": [
+          "A. Melnikova",
+          "B. Zenaviev",
+          "C. Bosak",
+          "D. Kessikbayev"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=15",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Entertainment: Board Games",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "What is the most challenging monster in the Dungeons & Dragons 5th Edition Monster Manual?",
+        "category_badge": "Entertainment: Board Games",
+        "difficulty_badge": "Hard",
+        "answers": [
+          "A. Lich",
+          "B. Beholder",
+          "C. Tarrasque",
+          "D. Displacer Beast"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "Which of the following characters is not in the board game Clue?",
+        "category_badge": "Entertainment: Board Games",
+        "difficulty_badge": "Medium",
+        "answers": [
+          "A. Reverend Green",
+          "B. Colonel Mustard",
+          "C. Miss Scarlet",
+          "D. Mister Indigo"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=16",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Science & Nature",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "What nucleotide pairs with guanine?",
+        "category_badge": "Science & Nature",
+        "difficulty_badge": "Hard",
+        "answers": [
+          "A. Cytosine",
+          "B. Uracil",
+          "C. Thymine",
+          "D. Adenine"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "What did Gregory Mendel use to test genetic crossovers?",
+        "category_badge": "Science & Nature",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Parrots",
+          "B. Flowers",
+          "C. Peas",
+          "D. Cats"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=17",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Science: Computers",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "What does the computer software acronym JVM stand for?",
+        "category_badge": "Science: Computers",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Just Virtual Machine",
+          "B. Java Virtual Machine",
+          "C. Java Vendor Machine",
+          "D. Java Visual Machine"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+        "category_badge": "Science: Computers",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. Microsoft",
+          "B. Commodore",
+          "C. Atari",
+          "D. Apple"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=18",
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  },
+  {
+    "category": "Science: Mathematics",
+    "questions_loaded": 2,
+    "questions": [
+      {
+        "number": 1,
+        "question": "The metric prefix \"atto-\" makes a measurement how much smaller than the base unit?",
+        "category_badge": "Science: Mathematics",
+        "difficulty_badge": "Easy",
+        "answers": [
+          "A. One Septillionth",
+          "B. One Quintillionth",
+          "C. One Billionth",
+          "D. One Quadrillionth"
+        ],
+        "answer_count": 4
+      },
+      {
+        "number": 2,
+        "question": "Which of the following mathematicians made major contributions to game theory?",
+        "category_badge": "Science: Mathematics",
+        "difficulty_badge": "Hard",
+        "answers": [
+          "A. Carl Friedrich Gauss",
+          "B. Leonhard Euler",
+          "C. Stefan Banach",
+          "D. John Von Neumann"
+        ],
+        "answer_count": 4
+      }
+    ],
+    "errors": [
+      "Results screen error: Page.wait_for_function: Timeout 5000ms exceeded."
+    ],
+    "network": [
+      "REQUEST: GET https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19",
+      "RESPONSE: 200 https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986&category=19"
+    ],
+    "console": []
+  }
+]
